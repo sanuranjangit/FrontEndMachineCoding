@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AbortController</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      padding: 2rem;
+    }
+
+    .actions {
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    button:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    #output {
+      margin-top: 1rem;
+      padding: 1rem;
+      background: #f5f5f5;
+      border-radius: 6px;
+      white-space: pre-wrap;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>AbortController</h1>
+  <p>
+    Fetching from
+    <a href="https://jsonplaceholder.typicode.com/" target="_blank">JSONPlaceholder</a>.
+    Click <strong>Cancel</strong> while loading to abort the request.
+  </p>
+
+  <div class="actions">
+    <button id="fetch-btn" type="button">Fetch Posts</button>
+    <button id="cancel-btn" type="button" disabled>Cancel</button>
+  </div>
+
+  <div id="output">Click Fetch Posts to load data.</div>
+
+  <script src="index.js"></script>
+</body>
+</html>
