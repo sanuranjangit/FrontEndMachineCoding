@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Promise</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      padding: 2rem;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    button:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    #output {
+      margin-top: 1rem;
+      padding: 1rem;
+      background: #f5f5f5;
+      border-radius: 6px;
+      white-space: pre-wrap;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>Promise</h1>
+  <p>
+    APIs:
+    <a href="https://jsonplaceholder.typicode.com/posts/1" target="_blank">JSONPlaceholder</a>
+    &
+    <a href="https://catfact.ninja/fact" target="_blank">Cat Fact</a>
+  </p>
+
+  <div class="actions">
+    <button id="all-btn" type="button">Promise.all</button>
+    <button id="all-settled-btn" type="button">Promise.allSettled</button>
+    <button id="race-btn" type="button">Promise.race</button>
+    <button id="any-btn" type="button">Promise.any</button>
+  </div>
+
+  <div id="output">Click a button to run a Promise method.</div>
+
+  <script src="index.js"></script>
+</body>
+</html>
